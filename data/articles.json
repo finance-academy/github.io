@@ -1,5 +1,26 @@
 [
   {
+    "id": "calculating-pip-value-for-slickorps-forex-cfds",
+    "title": "Calculating Pip Value for Slickorps Forex CFDs",
+    "category": "Article",
+    "summary": "By Kael | November 31, 2026 A pip tells a reader how far a currency quote moved. It does not, by itself, tell how much money was gained or lost. To translate a price idea into a risk estimate, the trader must know…",
+    "readTime": "3 min",
+    "date": "2026-12-01",
+    "tags": [
+      "Article"
+    ],
+    "body": {
+      "intro": "By Kael | November 31, 2026</p><p><img src=\"assets/github-calculating-pip-value-for-slickorps-forex-cfds-1.png\" alt=\"\" loading=\"lazy\">",
+      "heading1": "How quote currency, contract size and account currency change the calculation",
+      "section1": "A pip tells a reader how far a currency quote moved. It does not, by itself, tell how much money was gained or lost. To translate a price idea into a risk estimate, the trader must know position size, contract convention, quote currency and account currency. Each step is manageable when kept separate.",
+      "quote": "",
+      "heading2": "First find the pip value",
+      "section2": "For many major currency pairs, one pip is 0.0001; for yen pairs it is commonly 0.01. Check the convention for the instrument. A simple estimate is pip size multiplied by units of the base currency. The result is expressed in the quote currency, the second currency in the pair.</p><p>Consider a hypothetical EUR/USD position of 10,000 euros. At the common 0.0001 pip size, a one-pip move is $1 before costs because the quote currency is U.S. dollars. If that $1 must be reported in a hypothetical account denominated in pounds, it also needs a dollar-to-pound conversion. If that rate were 0.80 pounds per dollar, the pip’s account-currency value would be 0.80 pounds. The rate and position are examples, not a current quote or recommended size.</p><p><strong>Then distinguish margin from possible loss</strong></p><p>Margin is the amount set aside to open or maintain leveraged exposure. It is not the maximum loss. If a hypothetical position has a notional value of $10,000 and a 5% margin requirement, initial margin would be $500. A market move can still produce a loss larger than that amount, and financing or conversion charges can alter the account total. A stop order also cannot guarantee that a volatile market will fill at its trigger price.</p><p>Changing one input clarifies the lesson. If position size doubles while the price move stays the same, pip value doubles. If only account currency changes, market exposure is unchanged but the translated account result can change. If the holding period lengthens, financing can become more important even though the pip calculation is identical.</p><p><strong>Use platform comparisons to find the missing input</strong></p><p>OANDA’s margin education shows how notional size and a margin percentage produce a required amount, including currency conversion. IG’s charges material distinguishes spread and overnight funding, which belong after the pip calculation. Slickorps lists currency pairs, while its app agreement defines a base currency and says non-base-currency profit and loss may be converted into it; the product’s contract size and current charges still need checking before translating a hypothetical pip into an account amount. These resources answer different questions, so none replaces the applicable contract details.</p><p><strong>A learner’s three-line worksheet</strong></p><p>Write down: (1) pip size and number of units, (2) pip value in quote currency, and (3) conversion into account currency. Only after those lines are clear should margin and fees be added as separate constraints. This avoids a common shortcut: treating a small margin deposit as though it were a small market exposure.</p><p>The reusable principle is simple: price movement, exposure, margin and account reporting are related, but they are not synonyms. Calculate them one at a time, then bring them together.</p><p><strong>Sources for further reading</strong></p><p><a href=\"https://www.oanda.com/us-en/trading/calculating-margin/\">OANDA margin and leverage</a></p><p><a href=\"https://www.ig.com/uk/charges\">IG CFD charges</a></p><p><a href=\"https://www.slickorps.com/products\">Slickorps product page</a></p><p><a href=\"https://www.slickorps.com/\">Slickorps app website and footer agreement</a>",
+      "close": ""
+    },
+    "status": "published"
+  },
+  {
     "id": "ai-interest-rates-and-the-investors-real-advantage-in-2027",
     "title": "AI, Interest Rates, and the Investor’s Real Advantage in 2027",
     "category": "Article",
