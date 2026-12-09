@@ -1,5 +1,26 @@
 [
   {
+    "id": "how-leveraged-etf-rebalancing-can-amplify-a-stock-market-sell-off",
+    "title": "How Leveraged ETF Rebalancing Can Amplify a Stock Market Sell-Off",
+    "category": "Article",
+    "summary": "Leveraged ETF rebalancing can intensify a market decline because a fund designed to maintain a multiple of daily returns may have to sell exposure after prices fall. That selling is a mechanical response to the fund's…",
+    "readTime": "3 min",
+    "date": "2026-12-09",
+    "tags": [
+      "Article"
+    ],
+    "body": {
+      "intro": "<strong>Leveraged ETF rebalancing can intensify a market decline because a fund designed to maintain a multiple of daily returns may have to sell exposure after prices fall.</strong> That selling is a mechanical response to the fund's target, not necessarily a new judgment about a company's value. The Bank of England's November 2026 Financial Stability Report noted that procyclical rebalancing by leveraged single-stock ETFs, together with hedge-fund deleveraging, added sales pressure during recent equity-market volatility. For investors and traders, the key lesson is to separate a falling price from the reasons that may be accelerating the fall.",
+      "heading1": "What is leveraged ETF rebalancing?",
+      "section1": "A leveraged exchange-traded fund aims to deliver a stated multiple of an asset's <strong>daily</strong> return, such as two times or three times the move of a stock or index. To keep that daily exposure near its target, the manager adjusts derivatives or holdings as the underlying price changes. After a gain, the fund may need to add exposure; after a loss, it may need to cut exposure. This daily reset is why a leveraged ETF is a trading instrument with path-dependent behavior, rather than a simple long-term substitute for owning the underlying asset.",
+      "quote": "",
+      "heading2": "Why can selling feed on itself during a sharp decline?",
+      "section2": "The feedback loop is straightforward: an initial price drop reduces a leveraged fund's equity value, the fund sells to restore its target leverage, and that additional supply can pressure the underlying security further. If many investors hold similar trades, correlated selling can make the move larger and longer than the first piece of news alone would suggest. The <a href=\"https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026/\">Bank of England's Financial Stability Report</a> cited recent volatility involving leveraged single-stock ETFs linked to Samsung and SK Hynix as an example of rebalancing that amplified declines.</p><p><img src=\"assets/github-how-leveraged-etf-rebalancing-can-amplify-a-stock-market-sell-off-1.png\" alt=\"\" loading=\"lazy\"></p><p><strong>Leverage is an amplifier, not a forecast</strong></p><p>Leverage does not tell an investor whether a business is attractive or whether a market will recover. It changes the speed and size of the portfolio response to price moves. Margin requirements, risk limits, collateral calls, and stop-loss rules can produce similar forced-selling behavior across other participants. When several of these mechanisms operate at once, liquidity can become thinner precisely when investors most want to trade.</p><p><strong>How should investors and traders respond to a volatility spike?</strong></p><p>Start with position design, not prediction. Investors should check whether one stock, theme, or leveraged product dominates their portfolio and whether the potential drawdown is genuinely tolerable. Traders should define entry, exit, and maximum-loss rules before volatility expands, then reduce size when normal price ranges widen. A rebound may follow a sharp sell-off, but <strong>a bounce does not remove the risk created by excessive exposure</strong>.</p><p>Use the episode as a checklist: identify the underlying catalyst, distinguish discretionary investors from forced sellers, review liquidity, and avoid treating short-term market stress as proof of a permanent trend. Diversification, modest leverage, and a time horizon matched to the instrument remain practical defenses. The actionable conclusion is simple: understand the rules that govern a product before market pressure reveals them.</p><p><strong>Sources and further reading</strong></p><p><a href=\"https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026/\">Financial Stability Report - November 2026 | Bank of England – the UK's central bank</a> A primary regulatory report that directly explains how concentrated positioning, leveraged ETF rebalancing, and hedge-fund deleveraging can amplify equity volatility.",
+      "close": ""
+    },
+    "status": "published"
+  },
+  {
     "id": "wall-streets-23-hour-trading-day-more-access-more-risk-and-a-new-test-of-investo",
     "title": "Wall Street’s 23-Hour Trading Day: More Access, More Risk, and a New Test of Investor Discipline",
     "category": "Article",
